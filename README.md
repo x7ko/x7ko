@@ -10,7 +10,7 @@ Full Stack Developer · Clinical Psychologist
 
 ## Projects
 
-| [Arachn0de](https://github.com/x7ko/Arachn0de) | [ChoroyReader Mobile](https://github.com/x7ko/ChoroyReaderMobile) |
+| [Arachn0de]([https://github.com/x7ko/Arachn0de](https://github.com/x7ko/Arachn0de) | [ChoroyReader Mobile]([https://github.com/x7ko/ChoroyReaderMobile](https://github.com/x7ko/ChoroyReaderMobile)) |
 | :--- | :--- |
 | Privacy-focused task and project manager. | Mobile news reader. |
 | `Kotlin` `Java` | `Kotlin` `Python` `HTML` `AIDL` |
