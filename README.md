@@ -1,3 +1,5 @@
+# DEV | PS.
+
 | **DEV \| PS.** |
 |:---|
 | **Full Stack Developer · Clinical Psychology** |
@@ -10,26 +12,23 @@
 | **CURRENT PROJECTS** |
 | **Aracn0de** · Android · Kotlin · Privacy-focused software |
 | A privacy-oriented application for task and project management, built around encryption, local storage and user autonomy. |
-| `████████████░░░░░░░░` · IN DEVELOPMENT |
+| ![Aracn0de progress](./aracn0de-progress.svg) · IN DEVELOPMENT |
 | **ChoroyReader** · Desktop · Python |
 | A desktop news reader focused on organizing and accessing news content through a dedicated reading experience. |
-| `████████░░░░░░░░░░░░` · IN DEVELOPMENT |
+| ![ChoroyReader progress](./choroyreader-progress.svg) · IN DEVELOPMENT |
 | **CURRENT LEARNING** |
 | Cybersecurity · Python · Kotlin · Network Security · Digital Privacy |
 | **ABOUT** |
 | Developer with a background in Clinical Psychology. Interested in digital privacy, cryptography, cybersecurity and secure software development. I value free, transparent software and offline-first approaches whenever possible. |
 | *Building, learning and exploring.* |
 
+---
 
 # DEV | PS. — PROJECTS
 
 | **01 / Aracn0de** | **02 / ChoroyReader** |
 |:---:|:---:|
 | Android · Kotlin | Desktop · Python |
-| Aplicación de gestión de tareas y proyectos. | Lector de noticias para escritorio. |
-| `████████████░░░░` | `████████░░░░░░░░` |
+| Task and project management application focused on privacy. | Desktop news reader focused on organizing news content. |
+| ![Progress](./aracn0de-progress.svg) | ![Progress](./choroyreader-progress.svg) |
 | [Repository →](URL) | [Repository →](URL) |
-
-**![Progress](https://progress-bar.xyz/65/?width=300&color=78977D&suffix=%25)**
-
-![Progress](https://img.shields.io/badge/Progress-65%25-78977D?style=flat)
