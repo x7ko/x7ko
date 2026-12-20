@@ -19,3 +19,13 @@
 | **ABOUT** |
 | Developer with a background in Clinical Psychology. Interested in digital privacy, cryptography, cybersecurity and secure software development. I value free, transparent software and offline-first approaches whenever possible. |
 | *Building, learning and exploring.* |
+
+
+# DEV | PS. — PROJECTS
+
+| **01 / Aracn0de** | **02 / ChoroyReader** |
+|:---:|:---:|
+| Android · Kotlin | Desktop · Python |
+| Aplicación de gestión de tareas y proyectos. | Lector de noticias para escritorio. |
+| `████████████░░░░` | `████████░░░░░░░░` |
+| [Repository →](URL) | [Repository →](URL) |
