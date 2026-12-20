@@ -1,12 +1,57 @@
-Dev | Ps. ---
-HTML5, CSS3, JavaScript, Bootstrap, Angular, Node.js, TypeScript, Oracle Database y MySQL.
----------------------------------------------------------------------------------------------.
+```html
+<div align="center">
 
-Actualmente trabajo en dos proyectos personales: un lector de noticias para escritorio y una aplicación Android para la gestión de tareas y proyectos.
+# Dev | Ps.
+### Developer · Clinical Psychology
 
-En paralelo, estoy ampliando mis conocimientos en ciberseguridad a nivel inicial, profundizando en Python e introduciéndome en Kotlin, lenguaje que estoy aplicando al desarrollo de mi aplicación Android.
+Full Stack Developer interested in privacy, cybersecurity
+and the development of free, transparent and secure software.
 
-📫 LinkedIn: [/enriquebastian](https://www.linkedin.com/in/enriquebastian)  
+---
+
+### TECH STACK
+
+`HTML5` `CSS3` `JavaScript` `TypeScript`
+`Angular` `Bootstrap` `Node.js`
+`Python` `Kotlin` `Oracle Database` `MySQL`
+
+---
+
+### CURRENT PROJECTS
+
+**Aracn0de**
+<br>
+<sub>Android · Kotlin · Privacy-focused software</sub>
+<br>
+████████░░  EN DESARROLLO
+
+A privacy-oriented application for task and project management,
+designed around local storage, encryption and user autonomy.
+
+<br>
+
+**ChoroyReader**
+<br>
+<sub>Desktop · Python · News reader</sub>
+<br>
+██████░░░░  EN DESARROLLO
+
+A desktop news reader focused on organizing and accessing
+news content through a dedicated reading experience.
+
+---
+
+### CURRENT LEARNING
+
+Cybersecurity · Python · Kotlin
+
+Exploring network security, digital privacy, cryptography
+and secure software development.
+
+---
+
+</div>
+```
 
 
 
