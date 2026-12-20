@@ -29,3 +29,5 @@
 | Aplicación de gestión de tareas y proyectos. | Lector de noticias para escritorio. |
 | `████████████░░░░` | `████████░░░░░░░░` |
 | [Repository →](URL) | [Repository →](URL) |
+
+**![Progress](https://progress-bar.xyz/65/?width=300&color=78977D&suffix=%25)**
