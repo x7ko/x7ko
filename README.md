@@ -1,4 +1,4 @@
-Dev | Ps.
+Dev | Ps. ---
 HTML5, CSS3, JavaScript, Bootstrap, Angular, Node.js, TypeScript, Oracle Database y MySQL.
 ---------------------------------------------------------------------------------------------.
 
