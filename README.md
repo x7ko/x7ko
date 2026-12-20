@@ -1,8 +1,7 @@
 | **Full Stack Developer · Clinical Psychology** |
+|:---:|
 | 🇪🇸 Desarrollador interesado en la tecnología, la privacidad digital y el desarrollo de software libre y seguro. |
 | 🇬🇧 Developer interested in technology, digital privacy and free, secure software development. |
-
----
 
 | **TECH STACK** |
 |:---:|
